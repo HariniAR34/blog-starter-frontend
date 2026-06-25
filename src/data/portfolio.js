@@ -1,5 +1,4 @@
 import profileimg from '../assests/profileimg.jpg';
-import resume from '../assests/resume.pdf';
 
 export const profile = {
   name: 'Harini A R',
@@ -7,7 +6,6 @@ export const profile = {
   intro:
     'I build modern MERN applications, clean admin dashboards, and responsive portfolio experiences with a strong focus on usability and performance.',
   typingPhrases: ['MERN Stack Developer', 'React.js Enthusiast', 'Node.js Builder', 'MongoDB Learner'],
-  resumeUrl: 'resume.pdf',
   profileImage: profileimg,
   socialLinks: [
     { label: 'GitHub', href: 'https://github.com/HariniAR34' },
