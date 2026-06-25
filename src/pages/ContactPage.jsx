@@ -32,8 +32,7 @@ const ContactPage = () => {
     <div className="section-shell space-y-8">
       <SectionHeading
         eyebrow="Contact"
-        title="Let recruiters and visitors reach you easily"
-        description="Submitted messages are stored in MongoDB and later visible in the admin dashboard."
+        title="Eagerly waiting to hear from you"
       />
 
       <div className="grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
